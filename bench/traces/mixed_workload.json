@@ -1,0 +1,10 @@
+[
+  {"uncached_tokens": 24, "cached_tokens": 512, "decode_output_tokens": 48},
+  {"uncached_tokens": 32, "cached_tokens": 1024, "decode_output_tokens": 64},
+  {"uncached_tokens": 128, "cached_tokens": 0, "decode_output_tokens": 96},
+  {"uncached_tokens": 512, "cached_tokens": 256, "decode_output_tokens": 128},
+  {"uncached_tokens": 1024, "cached_tokens": 0, "decode_output_tokens": 64},
+  {"uncached_tokens": 48, "cached_tokens": 2048, "decode_output_tokens": 32},
+  {"uncached_tokens": 256, "cached_tokens": 512, "decode_output_tokens": 80},
+  {"uncached_tokens": 64, "cached_tokens": 768, "decode_output_tokens": 40}
+]

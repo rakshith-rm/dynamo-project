@@ -1,0 +1,14 @@
+{
+  "min_uncached_for_remote": 64,
+  "force_remote_above_uncached": 512,
+  "min_kv_hit_ratio_for_local": 0.75,
+  "max_prefill_queue_tokens_for_remote": 256.0,
+  "prefill_workers_active": true,
+  "cost_weights": {
+    "uncached_tokens": 1.0,
+    "kv_hit_bonus": 0.6,
+    "decode_queue": 0.35,
+    "prefill_queue": 0.45,
+    "kv_transfer": 1.0
+  }
+}

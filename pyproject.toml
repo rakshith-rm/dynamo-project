@@ -1,0 +1,28 @@
+[project]
+name = "conditional-pd"
+version = "0.1.0"
+description = "Adaptive cost-based conditional prefill/decode routing for NVIDIA Dynamo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+conditional-pd-bench = "bench.simulate:main"
+conditional-pd-compare = "bench.compare:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
